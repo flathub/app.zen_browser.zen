@@ -58,21 +58,21 @@ modules:
 
     sources:
       - type: archive
-        url: https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-x86_64.tar.xz
-        sha256: 5191e6107b8bd476addcc1e0997a35f4eb9092a106761578c32f75b9f58a25a9
+        url: https://github.com/zen-browser/desktop/releases/download/1.28b/zen.linux-x86_64.tar.xz
+        sha256: 40c8bf8ca5027dec36fdaaacf455b773d1957685e8b5c620f2f5c3e15c596da4
         strip-components: 0
         only-arches:
           - x86_64
 
       - type: archive
-        url: https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.linux-aarch64.tar.xz
-        sha256: 59dff27c93866288beced9a6eaa8d54acc6ec7729db13f4dfbdd1777f98686b7
+        url: https://github.com/zen-browser/desktop/releases/download/1.28b/zen.linux-aarch64.tar.xz
+        sha256: 0282a73d9cc1d98a2caedfa7761d0925d90fa86607f414a04480a06fa124fb5c
         strip-components: 0
         only-arches:
           - aarch64
 
       - type: archive
-        url: https://github.com/zen-browser/flatpak/releases/download/1.27.1b/archive.tar
-        sha256: 6fc76242d09af42d3f9699a4e85c2ec3bf699013c9e52f1aa7d356edf3a93f02
+        url: https://github.com/zen-browser/flatpak/releases/download/1.28b/archive.tar
+        sha256: fc226c1d64a2fbb3adf7ec4c124ff670dc71c52d102d6ad6daddd62d4cde6e21
         strip-components: 0
         dest: metadata
